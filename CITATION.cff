@@ -8,6 +8,13 @@ authors:
 version: v0.3
 date-released: "2026-07-21"
 repository-code: "https://github.com/MikhailSzh/weighted-lift-galois"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.21469624
+    description: "Concept DOI, resolves to the latest archived version"
+  - type: doi
+    value: 10.5281/zenodo.21469625
+    description: "DOI of version v0.3"
 license: MIT
 keywords:
   - Jacobian conjecture

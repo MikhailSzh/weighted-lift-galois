@@ -1,5 +1,7 @@
 # The Antiderivative Resolvent of the Weighted-Lift Family of Keller Maps
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21469624.svg)](https://doi.org/10.5281/zenodo.21469624)
+
 Structure theory of the weighted-lift family of counterexamples to the
 Jacobian Conjecture — with machine certificates (SymPy, exact arithmetic)
 and Lean 4 / Mathlib formalizations of the computational cores.
@@ -86,6 +88,13 @@ verification. The hand proofs were audited step-by-step before formalization
 ## Authors
 
 MikhailSzh and Claude (Fable 5, Anthropic).
+
+## Citation
+
+Archived at Zenodo: [10.5281/zenodo.21469625](https://doi.org/10.5281/zenodo.21469625)
+(v0.3, 2026-07-21); concept DOI resolving to the latest version:
+[10.5281/zenodo.21469624](https://doi.org/10.5281/zenodo.21469624).
+Citation metadata: [`CITATION.cff`](CITATION.cff).
 
 ## License
 
