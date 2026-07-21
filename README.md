@@ -59,9 +59,10 @@ anywhere:
 | `PhiIdentities.lean` | Theorem A instances: the four Φ-identities over an arbitrary commutative ring (machine-generated; every `ring` obligation pre-verified in SymPy) |
 | `DetLaw.lean` | Theorem C(iii) core: the invariant-plane Jacobian J₂ = −bcγ² for an *abstract* seed, via Mathlib's derivation chain rule |
 | `FiberResolvent.lean` | Theorem A core: the fiber over `(A, B, C)` with `C ≠ 0` is in exact bijection (`Set.BijOn`) with the simple roots of the resolvent Φ — over an arbitrary field, abstract seed |
+| `RadicalDescent.lean` | Theorem D core: radical descent over a UFD — if h^m = u·∏ gᵢ^eᵢ in the fraction field with the gᵢ squarefree, non-unit and pairwise coprime, then m ∣ eᵢ and h = w·∏ gᵢ^(eᵢ/m) for a ring unit w with wᵐ = u (multiplicity counting + integral closedness) |
 
-All five files are built and machine-checked end-to-end
-(`Build completed successfully (1763 jobs)`, zero `sorry`).
+All six files are built and machine-checked end-to-end
+(`Build completed successfully (1890 jobs)`, zero `sorry`).
 
 To build: install [elan](https://github.com/leanprover/elan), then
 

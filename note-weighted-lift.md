@@ -430,10 +430,14 @@ where the resolvent visibly drops degree (two leaves escaped).
    `sorry`): the sharp group-theoretic criterion of Theorem D, the
    Lagrange-interpolation trace identity behind Theorem C(i), the four
    Φ-identities of Theorem A, the 2D determinant core of Theorem C(iii)
-   with an abstract seed, and the chain of Theorem A itself — the fiber over
+   with an abstract seed, the chain of Theorem A itself — the fiber over
    a target with C ≠ 0 is in exact bijection (`Set.BijOn`) with the simple
-   roots of the resolvent, over an arbitrary field with an abstract seed.
-   All five build end-to-end (`Build completed successfully`, 1763 jobs).
+   roots of the resolvent, over an arbitrary field with an abstract seed —
+   and the radical-descent lemma of Theorem D: over a UFD, h^m = u·∏ gᵢ^eᵢ
+   in the fraction field with squarefree pairwise-coprime gᵢ forces m ∣ eᵢ
+   and yields the explicit m-th root h = w·∏ gᵢ^(eᵢ/m), w a unit with
+   wᵐ = u (multiplicity counting plus integral closedness of UFDs).
+   All six build end-to-end (`Build completed successfully`, 1890 jobs).
    The original F₀ has an independent Lean
    formalization by Cureton; formalizing Theorem B in full is a natural
    long-term target.
