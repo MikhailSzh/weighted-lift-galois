@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "The Antiderivative Resolvent of the Weighted-Lift Family of Keller Maps"
+type: software
+authors:
+  - name: "MikhailSzh"
+  - name: "Claude (Fable 5, Anthropic)"
+version: v0.3
+date-released: "2026-07-21"
+repository-code: "https://github.com/MikhailSzh/weighted-lift-galois"
+license: MIT
+keywords:
+  - Jacobian conjecture
+  - Keller maps
+  - monodromy
+  - Galois theory
+  - polynomial automorphisms
+  - Lean 4
+  - Mathlib
+abstract: >-
+  Structure theory of the weighted-lift family of counterexamples to the
+  Jacobian Conjecture: the fiber of every member is governed by a single
+  univariate resolvent equal to the antiderivative of the seed (Theorem A);
+  the geometric monodromy group of every member is the full symmetric group,
+  realized by etale non-injective self-maps of C^3 in every geometric degree
+  n >= 3 (Theorem B); the x-resolvent is depressed, disc = lead mod squares,
+  and det J = bc unconditionally (Theorem C); and a sharp radical criterion
+  G = H*[G,G] constraining the monodromy of etale dominant self-maps
+  (Theorem D). With SymPy certificates in exact arithmetic and Lean 4 /
+  Mathlib formalizations of five computational cores, built end-to-end with
+  zero sorry.
