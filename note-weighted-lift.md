@@ -430,8 +430,9 @@ where the resolvent visibly drops degree (two leaves escaped).
    `sorry`): the sharp group-theoretic criterion of Theorem D, the
    Lagrange-interpolation trace identity behind Theorem C(i), the four
    Φ-identities of Theorem A, and the 2D determinant core of Theorem C(iii)
-   with an abstract seed (this last core added at v0.3, its full compile
-   pending at the time of writing). The original F₀ has an independent Lean
+   with an abstract seed. All four build end-to-end
+   (`Build completed successfully`, 1762 jobs). The original F₀ has an
+   independent Lean
    formalization by Cureton; formalizing Theorem B in full is a natural
    long-term target.
 

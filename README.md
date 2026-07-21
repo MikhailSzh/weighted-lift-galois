@@ -57,10 +57,8 @@ anywhere:
 | `PhiIdentities.lean` | Theorem A instances: the four Φ-identities over an arbitrary commutative ring (machine-generated; every `ring` obligation pre-verified in SymPy) |
 | `DetLaw.lean` | Theorem C(iii) core: the invariant-plane Jacobian J₂ = −bcγ² for an *abstract* seed, via Mathlib's derivation chain rule |
 
-The first three files are built and machine-checked end-to-end.
-`DetLaw.lean` was added last; its first full build was still running when
-this commit was made — its verified status will be pinned in a follow-up
-commit.
+All four files are built and machine-checked end-to-end
+(`Build completed successfully (1762 jobs)`, zero `sorry`).
 
 To build: install [elan](https://github.com/leanprover/elan), then
 

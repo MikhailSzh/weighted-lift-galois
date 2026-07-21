@@ -103,7 +103,8 @@ theorem det_two_core (a b c : R) (p q : Polynomial R)
         * ((1 + X 0) * C b) := by
     rw [Derivation.comp_aeval_eq, smul_eq_mul, hW1]
   -- the seed relation, transported through aeval at w
-  have hc : C c * Polynomial.aeval ((1 + X 0) * (1 + C a * X 0 + C b * X 1))
+  have hc : C c * Polynomial.aeval
+        ((1 + X 0) * (1 + C a * X 0 + C b * X 1) : MvPolynomial (Fin 2) R)
         (Polynomial.derivative q)
       = ((1 + X 0) * (1 + C a * X 0 + C b * X 1))
         * Polynomial.aeval ((1 + X 0) * (1 + C a * X 0 + C b * X 1))
@@ -153,6 +154,6 @@ theorem det_two_core (a b c : R) (p q : Polynomial R)
   -- assemble: the p′-terms cancel pairwise; the seed relation kills the rest
   rw [e1, e2, e3, e4]
   linear_combination
-    (-(C b * (1 + C a * X 0 + C b * X 1))) * hc
+    (-(C b * (1 + C a * X 0 + C b * X 1)) : MvPolynomial (Fin 2) R) * hc
 
 end Jc2
