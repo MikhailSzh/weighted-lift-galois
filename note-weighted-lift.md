@@ -429,10 +429,12 @@ where the resolvent visibly drops degree (two leaves escaped).
    are additionally formalized in Lean 4 / Mathlib (directory `lean/`, zero
    `sorry`): the sharp group-theoretic criterion of Theorem D, the
    Lagrange-interpolation trace identity behind Theorem C(i), the four
-   Φ-identities of Theorem A, and the 2D determinant core of Theorem C(iii)
-   with an abstract seed. All four build end-to-end
-   (`Build completed successfully`, 1762 jobs). The original F₀ has an
-   independent Lean
+   Φ-identities of Theorem A, the 2D determinant core of Theorem C(iii)
+   with an abstract seed, and the chain of Theorem A itself — the fiber over
+   a target with C ≠ 0 is in exact bijection (`Set.BijOn`) with the simple
+   roots of the resolvent, over an arbitrary field with an abstract seed.
+   All five build end-to-end (`Build completed successfully`, 1763 jobs).
+   The original F₀ has an independent Lean
    formalization by Cureton; formalizing Theorem B in full is a natural
    long-term target.
 

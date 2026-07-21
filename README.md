@@ -56,9 +56,10 @@ anywhere:
 | `TraceZero.lean` | Theorem C(i) core: Σᵢ 1/∏_{j≠i}(vᵢ−vⱼ) = 0 for n ≥ 2 distinct nodes (top coefficient of Lagrange interpolation) |
 | `PhiIdentities.lean` | Theorem A instances: the four Φ-identities over an arbitrary commutative ring (machine-generated; every `ring` obligation pre-verified in SymPy) |
 | `DetLaw.lean` | Theorem C(iii) core: the invariant-plane Jacobian J₂ = −bcγ² for an *abstract* seed, via Mathlib's derivation chain rule |
+| `FiberResolvent.lean` | Theorem A core: the fiber over `(A, B, C)` with `C ≠ 0` is in exact bijection (`Set.BijOn`) with the simple roots of the resolvent Φ — over an arbitrary field, abstract seed |
 
-All four files are built and machine-checked end-to-end
-(`Build completed successfully (1762 jobs)`, zero `sorry`).
+All five files are built and machine-checked end-to-end
+(`Build completed successfully (1763 jobs)`, zero `sorry`).
 
 To build: install [elan](https://github.com/leanprover/elan), then
 
