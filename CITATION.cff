@@ -5,7 +5,7 @@ type: software
 authors:
   - name: "MikhailSzh"
   - name: "Claude (Fable 5, Anthropic)"
-version: v0.3
+version: v0.4
 date-released: "2026-07-21"
 repository-code: "https://github.com/MikhailSzh/weighted-lift-galois"
 identifiers:
@@ -34,5 +34,5 @@ abstract: >-
   and det J = bc unconditionally (Theorem C); and a sharp radical criterion
   G = H*[G,G] constraining the monodromy of etale dominant self-maps
   (Theorem D). With SymPy certificates in exact arithmetic and Lean 4 /
-  Mathlib formalizations of five computational cores, built end-to-end with
+  Mathlib formalizations of six computational cores, built end-to-end with
   zero sorry.

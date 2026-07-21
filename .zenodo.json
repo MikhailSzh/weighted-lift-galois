@@ -5,7 +5,7 @@
     { "name": "MikhailSzh" },
     { "name": "Claude (Fable 5, Anthropic)" }
   ],
-  "description": "Structure theory of the weighted-lift family of counterexamples to the Jacobian Conjecture. Theorem A: the fiber of every member is in exact bijection with the simple roots of a single univariate resolvent equal to the antiderivative of the seed. Theorem B: the geometric monodromy group of every member is the full symmetric group S_n, realized by etale non-injective self-maps of C^3 for every n >= 3. Theorem C: the x-resolvent is depressed (residue theorem), disc = lead modulo squares, and det J = bc identically for arbitrary seeds. Theorem D: a sharp radical criterion G = H&middot;[G,G] for etale dominant self-maps, forcing S_3 in degree 3 and A_4/S_4 in degree 4, and excluding solvable monodromy. Includes SymPy certificates (exact arithmetic) and Lean 4 / Mathlib formalizations of five computational cores (zero sorry). Research draft, not peer-reviewed.",
+  "description": "Structure theory of the weighted-lift family of counterexamples to the Jacobian Conjecture. Theorem A: the fiber of every member is in exact bijection with the simple roots of a single univariate resolvent equal to the antiderivative of the seed. Theorem B: the geometric monodromy group of every member is the full symmetric group S_n, realized by etale non-injective self-maps of C^3 for every n >= 3. Theorem C: the x-resolvent is depressed (residue theorem), disc = lead modulo squares, and det J = bc identically for arbitrary seeds. Theorem D: a sharp radical criterion G = H&middot;[G,G] for etale dominant self-maps, forcing S_3 in degree 3 and A_4/S_4 in degree 4, and excluding solvable monodromy. Includes SymPy certificates (exact arithmetic) and Lean 4 / Mathlib formalizations of six computational cores (zero sorry), including the radical-descent lemma behind Theorem D. Research draft, not peer-reviewed.",
   "keywords": [
     "Jacobian conjecture",
     "Keller maps",
@@ -15,5 +15,5 @@
     "Lean 4",
     "Mathlib"
   ],
-  "version": "v0.3"
+  "version": "v0.4"
 }
