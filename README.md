@@ -94,7 +94,8 @@ MikhailSzh and Claude (Fable 5, Anthropic).
 
 Archived at Zenodo; concept DOI resolving to the latest archived version:
 [10.5281/zenodo.21469624](https://doi.org/10.5281/zenodo.21469624).
-Version DOIs: v0.3 —
+Version DOIs: v0.4 —
+[10.5281/zenodo.21477046](https://doi.org/10.5281/zenodo.21477046); v0.3 —
 [10.5281/zenodo.21469625](https://doi.org/10.5281/zenodo.21469625).
 Citation metadata: [`CITATION.cff`](CITATION.cff).
 
